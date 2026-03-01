@@ -1,0 +1,6 @@
+Practice Notes
+
+
+1. Git basics completed
+2. GitHub integration done
+3. Branching and merging - next ste
